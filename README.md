@@ -4,7 +4,7 @@ Hi! I'm Emaan, a Computer Science student from Pakistan, aspiring to study abroa
 
 This is my personal portfolio website built with HTML, CSS, and JavaScript.
 
-**Live Website:** https://YOUR-USERNAME.github.io/portfolio/
+**Live Website:** https://emaan-code.github.io/portfolio/
 
 **Features:**
 - Responsive design for mobile and laptop
